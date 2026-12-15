@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class RotateArray {
 
     static void leftRotate(int arr[], int n) {
@@ -42,7 +44,4 @@ public class RotateArray {
 
         sc.close();
     }
-}
-
-    
 }
